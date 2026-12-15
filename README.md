@@ -1,6 +1,6 @@
 # Terraform Azure Infrastructure Lab
 
-[![Terraform CI](https://github.com/Ron200618/terraform-azure-lab/actions/workflows/terraform.yml/badge.svg)](https://github.com/Ron200618/terraform-azure-lab/actions/workflows/terraform.yml)
+[![Terraform CI](https://github.com/Ron200618/terraform-azure-portfolio/actions/workflows/terraform.yml/badge.svg)](https://github.com/Ron200618/terraform-azure-portfolio/actions/workflows/terraform.yml)
 
 ## Project Overview
 
@@ -61,7 +61,7 @@ flowchart TD
 ## Project Structure
 
 ```text
-terraform-azure-lab/
+terraform-azure-portfolio/
 ├── .github/
 │   └── workflows/
 │       └── terraform.yml
@@ -218,8 +218,8 @@ in 38 seconds.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Ron200618/terraform-azure-lab.git
-cd terraform-azure-lab
+git clone https://github.com/Ron200618/terraform-azure-portfolio.git
+cd terraform-azure-portfolio
 ```
 
 ### 2. Authenticate with Azure
