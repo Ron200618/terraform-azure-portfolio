@@ -8,3 +8,7 @@ variable "ssh_source_ip" {
   type        = string
   description = "SSH_Source_IP"
 }
+variable "ssh_public_key" {
+  type        = string
+  description = "SSH_Public_Key"
+}
