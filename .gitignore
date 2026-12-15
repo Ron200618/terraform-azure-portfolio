@@ -22,3 +22,4 @@
 # Crash logs
 crash.log
 crash.*.log
+*:Zone.Identifier
