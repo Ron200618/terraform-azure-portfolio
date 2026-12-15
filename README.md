@@ -231,21 +231,22 @@ export ARM_SUBSCRIPTION_ID=$(az account show --query id -o tsv)
 
 ### 3. Configure the Environment
 
-Update backend.tf to reference your own Azure Storage Account
-and Blob Container.
+Copy the example configuration files:
 
-Create a terraform.tfvars file containing:
-
-```hcl
-vm_size        = "Standard_B1s"
-ssh_source_ip  = "YOUR_PUBLIC_IP/32"
-ssh_public_key = "YOUR_SSH_PUBLIC_KEY"
+```bash
+cp backend.hcl.example backend.hcl
+cp terraform.tfvars.example terraform.tfvars
 ```
 
+Update backend.hcl with your own Azure Storage Account,
+Resource Group and Blob Container details.
+
+Update terraform.tfvars with your VM size, allowed SSH
+source IP and SSH public key.
 ### 4. Initialize and Validate Terraform
 
 ```bash
-terraform init
+terraform init -reconfigure -backend-config=backend.hcl
 terraform fmt -recursive
 terraform validate
 ```
@@ -325,3 +326,17 @@ Terraform and Azure infrastructure challenges.
 - Implement automated security scanning.
 - Add infrastructure deployment with manual approval.
 - Improve monitoring and logging.
+
+### Project Status
+
+The Azure infrastructure was successfully deployed,
+tested and subsequently decommissioned to avoid
+unnecessary cloud costs.
+
+The repository is maintained as a portfolio project.
+The current CI pipeline performs Terraform formatting
+and validation checks without requiring Azure credentials.
+
+The original OIDC authentication, remote state management
+and automated Terraform planning were successfully tested
+and are documented in this repository.
